@@ -51,6 +51,6 @@ The rule says *when warranted*.
 Open an issue with a concrete transcript where the contract failed.
 Real failures are more useful than rewrites.
 ## License
-Text: CC BY 4.0. Scripts: MIT.
+Text: [CC BY 4.0](LICENSE-CC-BY-4.0.txt). Scripts: [MIT](LICENSE-MIT). See [LICENSE](LICENSE) for the licensing overview.
 ## Version
 v0.1 — first draft. See `CHANGELOG.md`.
